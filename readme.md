@@ -13,10 +13,22 @@
 </p>
 
 <p align="center">
-  <img src="docs/exoskeleton.jpg" width="520" alt="Hip exoskeleton worn during walking">
+  <img src="docs/exoskeleton.jpg" width="480" alt="Hip exoskeleton illustration">
 </p>
 
-<!-- TODO: replace or add a 5–10 s GIF of walking with the exoskeleton (docs/demo.gif). It is the most eye-catching part of a README. -->
+## Demo videos
+
+**Treadmill walking (8 s)**
+
+https://github.com/user-attachments/assets/43f50235-071a-4e5e-a531-afee412b52b8
+
+**Overground walk → stop (12 s)**
+
+https://github.com/user-attachments/assets/2ed3fa21-60ba-46b7-9919-f86fe9db56fb
+
+**Stair descent (15 s)**
+
+https://github.com/user-attachments/assets/7b4c80ff-ec95-4844-8c49-bb7fd63db936
 
 ## Highlights
 
