@@ -18,17 +18,13 @@
 
 ## Demo videos
 
-**Treadmill walking (8 s)**
-
-https://github.com/user-attachments/assets/43f50235-071a-4e5e-a531-afee412b52b8
-
-**Overground walk → stop (12 s)**
-
-https://github.com/user-attachments/assets/2ed3fa21-60ba-46b7-9919-f86fe9db56fb
-
-**Stair descent (15 s)**
-
-https://github.com/user-attachments/assets/7b4c80ff-ec95-4844-8c49-bb7fd63db936
+<table>
+  <tr>
+    <td width="33%"><video src="https://github.com/user-attachments/assets/7f5660f8-96cb-4438-88d9-6d96de838a20" controls muted></video></td>
+    <td width="33%"><video src="https://github.com/user-attachments/assets/46c0d5ee-49f5-4f54-b6a2-c4490c0ca2f8" controls muted></video></td>
+    <td width="33%"><video src="https://github.com/user-attachments/assets/d4eda3dc-a19f-447b-ab03-9312fcf21cb6" controls muted></video></td>
+  </tr>
+</table>
 
 ## Highlights
 
