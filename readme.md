@@ -27,17 +27,9 @@
 
 ## System overview
 
-```mermaid
-%%{init: {'themeVariables': {'fontSize': '18px'}}}%%
-flowchart TB
-    IMU["Thigh IMUs × 2<br/>angle θ, velocity ω (UART)"] --> F["Filtering &<br/>peak detection"]
-    F --> AO["Adaptive oscillators<br/>predict phase ahead"]
-    F --> PO["Phase portrait<br/>φ = atan2(ω, θ)"]
-    AO --> SW{"Mode switch<br/>AO prediction error"}
-    PO --> SW
-    SW --> TQ["Assistive current<br/>I = K · sin(φ)"]
-    TQ --> M["ODrive drivers (CAN)<br/>→ hip motors"]
-```
+<p align="center">
+  <img src="docs/system-overview.png" width="340" alt="System overview: IMUs, filtering, AO/PO phase estimation, mode switch, assistive current, motors">
+</p>
 
 Every control cycle (50 ms), for each leg:
 
